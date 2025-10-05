@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple HTML Page</title>
+  <style>
+    /* Minimal styling */
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+    header { background:#4CAF50; color:white; padding: 1rem; text-align:center; }
+    nav { background:#333; }
+    nav a { color: white; display:inline-block; padding: 0.75rem 1rem; text-decoration:none; }
+    nav a:hover { background:#444; }
+    main { padding: 1rem; }
+    .card { border: 1px solid #ddd; padding: 1rem; border-radius: 6px; max-width: 700px; margin: 1rem auto; }
+    footer { text-align:center; padding: 1rem; background:#f4f4f4; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Simple Page</h1>
+    <p>Small example to get started with HTML</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="home" class="card">
+      <h2>Home</h2>
+      <p>This is a basic HTML layout with header, nav, main content, and footer. Edit the text to make it your own.</p>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>Use this area to write about yourself or your project.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> My Simple Site
+  </footer>
+
+  <script>
+    // small JS to set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
